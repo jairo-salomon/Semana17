@@ -1,0 +1,22 @@
+# Java / Spring Boot
+backend/target/
+backend/.idea/
+backend/*.iml
+
+# Angular / Node
+frontend/node_modules/
+frontend/dist/
+frontend/.angular/
+frontend/coverage/
+
+# Entornos y credenciales
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
